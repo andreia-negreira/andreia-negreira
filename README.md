@@ -1,19 +1,16 @@
-## Hi there 👋, I'm [Andreia!](https://github.com/andreia-negreira) 👩‍💻
+<div align="center">
+   <img width=100% src=https://capsule-render.vercel.app/api?type=waving&height=100&color=gradient&reversal=true />
+</div>
 
-🚀 Welcome to my GitHub repository, where innovation meets code – explore my projects, contributions, and the journey of turning ideas into reality! 🌟
+<h1 align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Righteous&pause=500&color=B24392&size=35&center=true&vCenter=true&random=false&width=435&lines=Hi+all+!+%F0%9F%91%8B+;+I'm+Andreia+Negreira!" alt="Andreia Negreira" /></a>
+    </h1>
+<h3 align="center"> Data Engineer 👩🏻‍💻| Cloud & AI Engineer ☁️🤖🛠️ </h3>
 
-<right>
-<a href="https://www.linkedin.com/in/andreiahnegreira/" target="_blank">
-    <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white&color=071A2C" alt="LinkedIn"/>
-  </a>
-</right>
 
-## 🧑‍🎓 Studies
-
-- **Junior Data Engineer**: AI Bootcamp with track in Data Engineering at [BeCode.org](https://becode.org/)
-  - ETL pipelines, Machine Learning, Artificial Intelligence, Cloud Computing and Data Analysis
-- **Master in Chemical and Biochemical Process Engineering**
-- **Environmental Engineer**
+<div align="center" style="display: block;">
+    <img align="center" alt="GIF" src="programmer.gif" width="500" height="320" />
+</div>
 
 # Languages and Tools
 
